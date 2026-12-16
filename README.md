@@ -42,14 +42,14 @@
       <code>C++</code> <code>HIP</code> <code>OpenMP</code>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://github.com/pearcepackman/CorePanel"><img src="assets/corepanel.png" width="100%" alt="CorePanel showing live hardware charts" /></a>
+      <a href="https://github.com/pearcepackman/CorePanel"><img src="assets/corepanel.gif" width="79%" alt="CorePanel showing live hardware charts" /></a>
       <br><br>
       <strong><a href="https://github.com/pearcepackman/CorePanel">CorePanel</a></strong><br>
       Desktop hardware monitor that charts live CPU, GPU, RAM, and disk readings.<br><br>
       <code>C++</code> <code>C#</code> <code>Qt</code>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://github.com/pearcepackman/Smart-home-dashboard"><img src="assets/smarthome.png" width="100%" alt="Smart home app showing sensor history" /></a>
+      <a href="https://github.com/pearcepackman/Smart-home-dashboard"><img src="assets/smarthome.gif" width="29%" alt="Smart home app showing sensor history" /></a>
       <br><br>
       <strong><a href="https://github.com/pearcepackman/Smart-home-dashboard">Smart Home Dashboard</a></strong><br>
       ESP32 sensor readings sent through a Node.js backend to a mobile app.<br><br>
