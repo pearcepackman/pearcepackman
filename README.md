@@ -4,8 +4,7 @@
 
 <p align="center">
   <strong>Software Engineer @ <a href="https://www.occamsgroup.com/">Occams Group</a></strong><br>
-  CS @ UMBC, graduating December 2026<br>
-  Undergraduate Research Assistant @ <a href="https://damslabumbc.github.io/">DAMS Lab</a>
+  B.S. Computer Science @ UMBC, December 2026
 </p>
 
 <p align="center">
@@ -27,7 +26,7 @@
   <strong>DAMS Lab</strong><br>
   Real-time indoor navigation using 20+ Bluetooth beacons across three floors of a UMBC building.<br>
   I handled the hardware, signal processing, and multi-floor pathfinding.<br>
-  Presented at three UMBC research days, and now helping build SPACES, a new IoT course launching in 2027.
+  Presented at three UMBC research days, and designed two ESP32 IoT labs for SPACES, a new UMBC course launching in 2027.
 </p>
 
 <h2 align="center">Featured Projects</h2>
